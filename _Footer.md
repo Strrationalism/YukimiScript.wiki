@@ -1,1 +1,1 @@
-<center>[弦语蝶梦游戏工作室 2021](http://xydm.xyz)</center>
+[弦语蝶梦游戏工作室 2021](http://xydm.xyz)
