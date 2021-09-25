@@ -14,7 +14,11 @@
 您可以阅读以下资料以了解YukimiScript的基本文法：
 
 * [快速开始](https://github.com/Strrationalism/YukimiScript/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
-* 内部宏参考
+
+如果您需要了解语言内部提供了哪些设施，可以参考：
+
+* 系统宏参考
+* 系统外部定义参考
 
 如果您需要严格的文法定义文档，可以阅读以下资料：
 
