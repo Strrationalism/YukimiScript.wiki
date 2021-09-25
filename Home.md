@@ -17,7 +17,7 @@
 
 如果您需要严格的文法定义文档，可以阅读以下资料：
 
-* 文法定义
+* [文法定义](https://github.com/Strrationalism/YukimiScript/wiki/%E6%96%87%E6%B3%95%E5%AE%9A%E4%B9%89)
 
 如果您需要系统宏、系统外部定义的参考，可以阅读以下资料：
 
