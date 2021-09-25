@@ -1,1 +1,47 @@
-Welcome to the YukimiScript wiki!
+# 概述
+
+关于YukimiScript的信息，请查看[Github上的README文档](https://github.com/Strrationalism/YukimiScript/blob/main/README.md)。
+
+---
+
+# 导引
+
+您可以在Github Wiki目录中找到下面提到的资料。
+
+## 我正在使用YukimiScript
+
+您可以阅读以下资料以了解YukimiScript的基本文法：
+
+* 快速开始
+* 宏
+
+如果您需要严格的文法定义文档，可以阅读以下资料：
+
+* 文法定义
+
+## 我要把YukimiScript编译到自己的目标码
+
+您可以在阅读“我正在使用YukimiScript”的部分后，阅读以下资料以了解YukimiScript的编译流程：
+
+* 编译
+
+您可以参考已有的代码生成器的资料：
+
+* 目标代码
+
+
+## 我正在将YukimiScript集成到我的引擎
+
+您可以在阅读“我正在使用YukimiScript”的部分后，阅读以下资料以了解如何将YukimiScript集成到您的引擎：
+
+* 目标代码
+* 引擎集成指南
+
+
+## 我正在为YukimiScript开发可视化编辑器
+
+您可以在阅读“我正在使用YukimiScript”的部分后，阅读以下资料以了解如何为YukimiScript开发可视化编辑器：
+
+* 编译
+* 编辑器集成指南
+
