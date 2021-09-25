@@ -28,7 +28,7 @@
 
 您可以在阅读“我正在使用YukimiScript”的部分后，阅读以下资料以了解YukimiScript的编译流程：
 
-* 编译
+* [编译](https://github.com/Strrationalism/YukimiScript/wiki/%E7%BC%96%E8%AF%91)
 
 您可以参考已有的代码生成器的资料：
 
@@ -45,6 +45,6 @@
 
 您可以在阅读“我正在使用YukimiScript”的部分后，阅读以下资料以了解如何为YukimiScript开发可视化编辑器：
 
-* 编译
+* [编译](https://github.com/Strrationalism/YukimiScript/wiki/%E7%BC%96%E8%AF%91)
 * 集成指南
 
