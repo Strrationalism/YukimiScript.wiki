@@ -15,14 +15,14 @@
 
 * [快速开始](https://github.com/Strrationalism/YukimiScript/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
 
-如果您需要了解语言内部提供了哪些设施，可以参考：
-
-* 系统宏参考
-* 系统外部定义参考
-
 如果您需要严格的文法定义文档，可以阅读以下资料：
 
 * 文法定义
+
+如果您需要系统宏、系统外部定义的参考，可以阅读以下资料：
+
+* [系统宏参考](https://github.com/Strrationalism/YukimiScript/wiki/%E7%B3%BB%E7%BB%9F%E5%AE%8F%E5%8F%82%E8%80%83)
+* [系统外部定义参考](https://github.com/Strrationalism/YukimiScript/wiki/%E7%B3%BB%E7%BB%9F%E5%A4%96%E9%83%A8%E5%AE%9A%E4%B9%89%E5%8F%82%E8%80%83)
 
 ## 我正在把YukimiScript编译到自己的目标码
 
