@@ -1,3 +1,5 @@
+[TOC]
+
 # 概述
 
 关于YukimiScript的信息，请查看[Github上的README文档](https://github.com/Strrationalism/YukimiScript/blob/main/README.md)。
@@ -13,7 +15,7 @@
 您可以阅读以下资料以了解YukimiScript的基本文法：
 
 * [快速开始](https://github.com/Strrationalism/YukimiScript/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
-* 宏
+* 内部宏参考
 
 如果您需要严格的文法定义文档，可以阅读以下资料：
 
