@@ -32,19 +32,19 @@
 
 您可以参考已有的代码生成器的资料：
 
-* 目标代码
+* [目标代码](https://github.com/Strrationalism/YukimiScript/wiki/%E7%9B%AE%E6%A0%87%E4%BB%A3%E7%A0%81)
 
 ## 我正在将YukimiScript集成到我的引擎
 
 您可以在阅读“我正在使用YukimiScript”的部分后，阅读以下资料以了解如何将YukimiScript集成到您的引擎：
 
-* 目标代码
-* 集成指南
+* [目标代码](https://github.com/Strrationalism/YukimiScript/wiki/%E7%9B%AE%E6%A0%87%E4%BB%A3%E7%A0%81)
+* [集成指南](https://github.com/Strrationalism/YukimiScript/wiki/%E9%9B%86%E6%88%90%E6%8C%87%E5%8D%97)
 
 ## 我正在为YukimiScript开发可视化编辑器
 
 您可以在阅读“我正在使用YukimiScript”的部分后，阅读以下资料以了解如何为YukimiScript开发可视化编辑器：
 
 * [编译](https://github.com/Strrationalism/YukimiScript/wiki/%E7%BC%96%E8%AF%91)
-* 集成指南
+* [集成指南](https://github.com/Strrationalism/YukimiScript/wiki/%E9%9B%86%E6%88%90%E6%8C%87%E5%8D%97)
 
