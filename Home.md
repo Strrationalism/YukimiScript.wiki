@@ -20,7 +20,7 @@
 
 * 文法定义
 
-## 我要把YukimiScript编译到自己的目标码
+## 我正在把YukimiScript编译到自己的目标码
 
 您可以在阅读“我正在使用YukimiScript”的部分后，阅读以下资料以了解YukimiScript的编译流程：
 
@@ -30,14 +30,12 @@
 
 * 目标代码
 
-
 ## 我正在将YukimiScript集成到我的引擎
 
 您可以在阅读“我正在使用YukimiScript”的部分后，阅读以下资料以了解如何将YukimiScript集成到您的引擎：
 
 * 目标代码
 * 引擎集成指南
-
 
 ## 我正在为YukimiScript开发可视化编辑器
 
